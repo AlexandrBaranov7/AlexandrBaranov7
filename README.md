@@ -42,11 +42,7 @@ The highest-leverage skill in the industry right now, and the one I have pushed 
 
 ## Open Source Contributions
 
-**[Telegram for macOS](https://github.com/TelegramMessenger/telegram-macos)** — cross-platform testing, tooling and UI rendering.
-
-- [#1311](https://github.com/TelegramMessenger/telegram-macos/pull/1311) — Made video thumbnail timing tests portable to Linux while preserving the original macOS output. Merged.
-- [#1335](https://github.com/TelegramMessenger/telegram-macos/pull/1335) — Fixed Unicode and literal filename handling in the pre-commit checker. [Landed separately on beta](https://github.com/TelegramMessenger/telegram-macos/pull/1335#issuecomment-7960657915).
-- [#1352](https://github.com/TelegramMessenger/telegram-macos/pull/1352) — Unified the rich-text editor button palette with cross-platform tests and 2,048 pixel-identical before/after render pairs. Merged.
+- [Telegram for macOS](https://github.com/TelegramMessenger/telegram-macos)
 
 ## Toolbox
 
