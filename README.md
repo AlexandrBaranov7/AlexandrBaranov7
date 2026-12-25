@@ -60,7 +60,7 @@ The highest-leverage skill in the industry right now, and the one I have pushed 
 
 **Coding agents**
 
-![Claude Code](https://img.shields.io/badge/Claude%20Code-2f363d?style=flat-square&logo=claude&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-2f363d?style=flat-square) ![Antigravity](https://img.shields.io/badge/Antigravity-2f363d?style=flat-square&logo=google&logoColor=white) ![Cursor](https://img.shields.io/badge/Cursor-2f363d?style=flat-square&logo=cursor&logoColor=white) ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-2f363d?style=flat-square&logo=githubcopilot&logoColor=white) ![Gemini CLI](https://img.shields.io/badge/Gemini%20CLI-2f363d?style=flat-square&logo=googlegemini&logoColor=white) ![OpenCode](https://img.shields.io/badge/OpenCode-2f363d?style=flat-square&logo=opencode&logoColor=white) ![Cline](https://img.shields.io/badge/Cline-2f363d?style=flat-square&logo=cline&logoColor=white) ![Windsurf](https://img.shields.io/badge/Windsurf-2f363d?style=flat-square&logo=windsurf&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-2f363d?style=flat-square&logo=claude&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-2f363d?style=flat-square) ![Antigravity](https://img.shields.io/badge/Antigravity-2f363d?style=flat-square&logo=google&logoColor=white)
 
 ## How I work
 
